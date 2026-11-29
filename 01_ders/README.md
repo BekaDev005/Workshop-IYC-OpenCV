@@ -2,7 +2,6 @@
 
 `_1_ders.py` için `README.md`
 
-markdown
 # Temel Görüntü Okuma, Fallback Tuval Oluşturma ve Boyut Analizi
 
 Bu uygulama, diskten bir görüntü dosyasının okunmasını, dosya bulunamadığında programın çökmesini önleyen yedek (fallback)
