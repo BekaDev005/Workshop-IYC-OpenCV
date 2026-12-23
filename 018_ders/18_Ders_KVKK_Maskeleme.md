@@ -15,4 +15,5 @@ Haar Cascade ile **yüz** ve Canny + morfolojik kapama + en/boy/doluluk filtresi
 ```
 
 ## 3. Görsel Çıktı
-![KVKK Maskeleme](gorseller/18_ders_kvkk.png)
+<img width="800" height="1200" alt="18_ders_kvkk" src="https://github.com/user-attachments/assets/7a3a7ad9-94df-462a-993b-b0d6ffccfb08" />
+
