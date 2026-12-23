@@ -17,7 +17,7 @@ Projenin sorunsuz çalışması için klasör yapısının aşağıdaki gibi olm
 ```text
 proje_klasoru/
 │
-├── knn_odev.py
+├── knn_siniflandirma.py
 ├── README.md
 └── veriSeti/
     ├── elma/
@@ -105,3 +105,8 @@ weighted avg       0.90      0.88      0.87         8
 ```
 
 *(Not: Yukarıdaki metrikler örnek amaçlıdır; kendi veri setinize göre değişiklik gösterecektir.)*
+
+
+## 📊 Örnek Görsel Çıktı Formatı
+<img width="1915" height="941" alt="gorssel1" src="https://github.com/user-attachments/assets/34fcf1e7-0a90-4593-b96d-82f010f32ad7" />
+
