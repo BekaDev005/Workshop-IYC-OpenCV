@@ -56,6 +56,8 @@ Workshop-IYC-OpenCV/
 ├── 22_ders/                # YOLOv8 + ByteTrack şerit sayımı ve trafik analizi JSON
 ├── EvOrnek/                # Öğrenilenlerin birleştirildiği kişisel pratik ve AI uygulamaları
 └── README.md               # Proje dokümantasyonu
+├── face_finding/ 
+├── Classification/ 
 ```
 
 ---
