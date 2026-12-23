@@ -10,4 +10,5 @@
 ```
 
 ## 3. Görsel Çıktı
-![Otonom Karar Destek Sistemi](gorseller/20_ders_otonom_kds.png)
+<img width="960" height="400" alt="20_ders_otonom_kds" src="https://github.com/user-attachments/assets/db29e610-3af0-4750-9b91-bab1f26e2595" />
+
