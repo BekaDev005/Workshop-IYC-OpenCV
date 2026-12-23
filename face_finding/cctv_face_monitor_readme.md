@@ -7,7 +7,8 @@ Bu proje, **Streamlit**, **OpenCV** ve **`face_recognition`** kütüphaneleri ku
 ## 🖼️ Uygulama Görseli
 
 <!-- Kendi ekran görüntünüzü proje klasörüne ekleyip aşağıdaki dosya yolunu güncelleyin -->
-![CCTV Face Monitor Arayüzü](assets/screenshot.png)
+<img width="2688" height="1512" alt="gorsel1" src="https://github.com/user-attachments/assets/a5e78eed-7318-4992-8f9e-39b215bf35f9" />
+
 
 *(Yukarıdaki görsel yolunu kendi ekran görüntünüzün bulunduğu konuma göre — örneğin `gorsel.png` — güncelleyebilirsiniz.)*
 
@@ -97,10 +98,3 @@ Tarayıcınızda açılan panelin sol kenar çubuğundan şu ayarları yapabilir
 ├── alerts/             # Tespit edilen eşleşme görüntülerinin kaydedildiği klasör (otomatik oluşur)
 └── README.md           # Proje dokümantasyonu
 ```
-
----
-
-## ⚠️ Bilinen Notlar ve Güvenlik
-
-* Uygulama arayüzü şu an **Rusça** metinler içermektedir. İsterseniz `face_finding.py` içindeki `st.*` etiketlerini Türkçeye çevirebilirsiniz.
-* IP kamera bağlantısında RTSP şifrenizi herkese açık repolarda paylaşmamaya dikkat edin.
