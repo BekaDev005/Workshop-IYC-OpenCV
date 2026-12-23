@@ -11,4 +11,5 @@ Deniz/su yüzeyi sahnelerinde **LAB + CLAHE aydınlatma dengeleme**, **su rengi 
 ```
 
 ## 3. Görsel Çıktı
-![Su Üstü Hedef Tespiti](gorseller/19_ders_su_ustu.png)
+<img width="960" height="400" alt="19_ders_su_ustu" src="https://github.com/user-attachments/assets/480a685b-19b2-4770-99e1-5d2153bff4f7" />
+
