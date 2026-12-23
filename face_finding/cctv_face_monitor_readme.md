@@ -10,7 +10,6 @@ Bu proje, **Streamlit**, **OpenCV** ve **`face_recognition`** kütüphaneleri ku
 <img width="2688" height="1512" alt="gorsel1" src="https://github.com/user-attachments/assets/a5e78eed-7318-4992-8f9e-39b215bf35f9" />
 
 
-*(Yukarıdaki görsel yolunu kendi ekran görüntünüzün bulunduğu konuma göre — örneğin `gorsel.png` — güncelleyebilirsiniz.)*
 
 ---
 
