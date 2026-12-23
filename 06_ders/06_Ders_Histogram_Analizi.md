@@ -25,4 +25,5 @@ Gri seviye görüntülerin piksel parlaklık dağılımlarını (histogramların
 
 ## 4. Görsel Çıktı
 Üst sırada test görüntüleri, alt sırada ise her birine ait histogram ve otomatik teşhis metni yer alır:
-![6. Ders Histogram Analizi](gorseller/6_ders_histogram.png)
+<img width="1024" height="400" alt="6_ders_histogram" src="https://github.com/user-attachments/assets/4da05c2a-96e1-4420-a995-ca62a31e6782" />
+
