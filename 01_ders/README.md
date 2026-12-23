@@ -1,4 +1,4 @@
-<img width="800" height="600" alt="d01_goruntu_anatomisi" src="https://github.com/user-attachments/assets/d035e220-009f-401b-bcbe-3a10a5f72e42" />
+
 ---
 
 `_1_ders.py` için `README.md`
