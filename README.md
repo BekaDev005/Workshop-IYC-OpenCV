@@ -98,31 +98,31 @@ Workshop-IYC-OpenCV/
 * **Ne Öğrendim?** Sentetik **Gaussian** ve **tuz-biber** gürültülerine karşı Ortalama, Gauss ve Medyan filtrelerini **PSNR (dB)** metriğiyle yarıştırdım; tuz-biber gürültüsünde Medyan filtrenin açık ara üstün olduğunu doğruladım.
 * **Çalıştırma:** `python _9_Ders.py`
 
-### 🔟 [10_ders](./10_ders) — Canlı Gürültü Temizleme ve Bilateral Filtre
+### 🔟 [10_ders](./010_ders) — Canlı Gürültü Temizleme ve Bilateral Filtre
 * **Ne Öğrendim?** Canlı akışta Ortalama, Gauss, Medyan ve kenar koruyan **Bilateral** filtreleri FPS ve Laplacian keskinlik ölçümüyle karşılaştırdım; `cv2.absdiff` paneli ile filtrenin sildiği detayları görselleştirdim.
 * **Çalıştırma:** `python _10_ders.py`
 
-### 1️⃣1️⃣ [11_ders](./11_ders) — Kenar Algılama: Sobel ve Canny
+### 1️⃣1️⃣ [11_ders](./011_ders) — Kenar Algılama: Sobel ve Canny
 * **Ne Öğrendim?** `cv2.Canny` öncesinde neden **Gaussian Blur** gerektiğini, **Sobel X** (dikey) ve **Sobel Y** (yatay) türevlerinin farkını ve Canny alt/üst eşik oranının (`alt ≈ üst / 2`) kenar sayısına etkisini analiz ettim.
 * **Çalıştırma:** `python _11_ders.py`
 
-### 1️⃣2️⃣ [12_ders](./12_ders) — Sabit, Otsu ve Adaptif Eşikleme
+### 1️⃣2️⃣ [12_ders](./012_ders) — Sabit, Otsu ve Adaptif Eşikleme
 * **Ne Öğrendim?** Dengesiz aydınlatılmış sahnelerde Sabit Eşik, otomatik **Otsu** ve **Adaptif Eşikleme** (`GAUSSIAN_C` / `MEAN_C`) yöntemlerini 2×2 canlı panelde karşılaştırıp blok boyutu ve `C` sabiti etkisini test ettim.
 * **Çalıştırma:** `python _12_ders.py`
 
-### 1️⃣3️⃣ [13_ders](./13_ders) — Morfolojik İşlemler
+### 1️⃣3️⃣ [13_ders](./013_ders) — Morfolojik İşlemler
 * **Ne Öğrendim?** Gürültülü ve delikli bir ikili maskede Aşınma (`erode`), Genişleme (`dilate`), Açma (`MORPH_OPEN`) ve Kapama (`MORPH_CLOSE`) işlemlerini uygulayarak **açma + kapama** reçetesiyle `1 parça, 0 delik` hedefine ulaştım.
 * **Çalıştırma:** `python _13_Ders.py`
 
-### 1️⃣4️⃣ [14_ders](./14_ders) — HSV Renk Maskesi ve Morfoloji
+### 1️⃣4️⃣ [14_ders](./014_ders) — HSV Renk Maskesi ve Morfoloji
 * **Ne Öğrendim?** Trackbar kaydırıcılarıyla **HSV** aralığını canlı ayarlamayı, ekran ortasındaki cismin rengini `p` tuşuyla öğrenmeyi, kırmızı renk sarmalını (`H alt > H ust`) iki aralık birleştirerek çözmeyi ve morfolojinin maske temizliğine etkisini uyguladım.
 * **Çalıştırma:** `python _14_Ders.py`
 
-### 1️⃣5️⃣ [15_ders](./15_ders) — Kontur, Bounding Box ve Centroid
+### 1️⃣5️⃣ [15_ders](./015_ders) — Kontur, Bounding Box ve Centroid
 * **Ne Öğrendim?** `cv2.findContours`, alan filtresi (`contourArea`), sınırlayıcı kutu (`boundingRect`) ve görüntü momentleri (`moments`) ile nesne ağırlık merkezi (centroid) ve en/boy oranı hesaplamayı öğrendim.
 * **Çalıştırma:** `python _15_Ders.py`
 
-### 1️⃣6️⃣ [16_ders](./16_ders) — Nesne Takibi (Tracking) ve Çizgi Sayacı
+### 1️⃣6️⃣ [16_ders](./016_ders) — Nesne Takibi (Tracking) ve Çizgi Sayacı
 * **Ne Öğrendim?** Öklid mesafesi tabanlı `MerkezIzleyici` sınıfıyla nesnelere kareler boyunca sabit ID atamayı, yörünge izi çizmeyi ve `CizgiSayaci` ile belirlenen çizgiden aşağı/yukarı geçen nesneleri saymayı geliştirdim.
 * **Çalıştırma:** `python _16_Ders.py`
 
@@ -130,15 +130,15 @@ Workshop-IYC-OpenCV/
 * **Ne Öğrendim?** `customtkinter` ve `PIL` kullanarak video/kamera oynatma, parlaklık/kontrast/eşik kaydırıcıları, fare ile poligon ROI (şerit) çizimi, ekran görüntüsü alma ve MP4 video kaydı yapabilen bir masaüstü kontrol paneli tasarladım.
 * **Çalıştırma:** `python _17_Ders.py`
 
-### 1️⃣8️⃣ [18_ders](./18_ders) — KVKK Yüz ve Plaka Maskeleme
+### 1️⃣8️⃣ [18_ders](./018_ders) — KVKK Yüz ve Plaka Maskeleme
 * **Ne Öğrendim?** Haar Cascade ile yüz, Canny + morfolojik kapama ile plaka adayı tespit edip **blur**, **mozaik** ve **düz kapatma** yöntemleriyle anonimleştirme yapmayı uyguladım.
 * **Çalıştırma:** `python _18_Ders.py`
 
-### 1️⃣9️⃣ [19_ders](./19_ders) — Su Üstü Hedef Tespiti
+### 1️⃣9️⃣ [19_ders](./019_ders) — Su Üstü Hedef Tespiti
 * **Ne Öğrendim?** **LAB + CLAHE** aydınlatma dengeleme, HSV su rengi öğrenme, parlama bastırma, ufuk üstü maskeleme ve **MOG2** arka plan çıkarmayı birleştirerek renk, hareket ve kesişim kiplerinde hedef tespiti yaptım.
 * **Çalıştırma:** `python _19_Ders.py`
 
-### 2️⃣0️⃣ [20_ders](./20_ders) — Otonom Karar Destek Sistemi
+### 2️⃣0️⃣ [20_ders](./020_ders) — Otonom Karar Destek Sistemi
 * **Ne Öğrendim?** Su üstü hedef tespitini ve `MerkezIzleyici`'yi **yönlendirme komutu (`SOLA DON` / `ILERI GIT` / `SAGA DON`)**, pinhole kamera kalibrasyonuyla mesafe/hız tahmini, poligon yasak bölge ihlal alarmı, HUD ve `telemetri.json` kaydı ile birleştirdim.
 * **Çalıştırma:** `python _20_ders.py`
 
@@ -146,7 +146,7 @@ Workshop-IYC-OpenCV/
 * **Ne Öğrendim?** `ultralytics` **YOLOv8** (`yolov8n.pt` / `yolov8s.pt`) ile trafik sınıflarını tespit etmeyi, farklı güven eşiklerinin (`conf`) sonuçlara etkisini incelemeyi ve CPU/GPU çıkarım hızını (FPS) kıyaslamayı öğrendim.
 * **Çalıştırma:** `python _21_ders.py`
 
-### 2️⃣2️⃣ [22_ders](./22_ders) — Gerçek Zamanlı Yol Güvenliği ve ByteTrack
+### 2️⃣2️⃣ [22_ders](./022_ders) — Gerçek Zamanlı Yol Güvenliği ve ByteTrack
 * **Ne Öğrendim?** **YOLOv8 + ByteTrack** (`model.track`) ile sol/sağ şerit poligonlarında anlık ve toplam benzersiz araç sayımı, yoğunluk etiketi (`AKICI` / `ORTA` / `YOGUN`), kare atlama optimizasyonu ve `trafik_analizi.json` raporlaması gerçekleştirdim.
 * **Çalıştırma:** `python _22_ders.py`
 
