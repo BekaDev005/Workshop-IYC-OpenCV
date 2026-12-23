@@ -32,7 +32,9 @@ Görüntülere yapay olarak **Gaussian gürültüsü** (sensör kumlanması) ve 
 
 ## 4. Görsel Çıktılar
 ### Deney 1: Gaussian Gürültü
-![Gaussian](gorseller/9_ders_gaussian.png)
+<img width="1360" height="260" alt="9_ders_gaussian" src="https://github.com/user-attachments/assets/4ef04534-7119-4620-b3cc-d8558b008e4c" />
+
 
 ### Deney 2: Tuz-Biber Gürültüsü
-![Tuz-Biber](gorseller/9_ders_tuz_biber.png)
+<img width="1360" height="260" alt="9_ders_tuz_biber" src="https://github.com/user-attachments/assets/fbe18a33-91fb-4a5e-a5b5-937ec1ed0056" />
+
