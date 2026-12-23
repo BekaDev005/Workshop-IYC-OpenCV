@@ -11,4 +11,5 @@ Eşikleme ve kontur tespitiyle bulunan nesneleri **Öklid mesafesi tabanlı `Mer
 ```
 
 ## 3. Görsel Çıktı
-![Nesne Takibi](gorseller/16_ders_takip.png)
+<img width="640" height="400" alt="16_ders_takip" src="https://github.com/user-attachments/assets/03755376-2b7b-45a8-9fd9-a24056747e6d" />
+
