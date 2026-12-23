@@ -30,10 +30,6 @@ Düşük kontrastlı veya dengesiz aydınlatılmış görüntülerde kontrast ar
 
 ## 4. Görsel Çıktılar
 ### Deney A: Düzgün Işık, Düşük Kontrast
-![Deney A](gorseller/7_ders_deney_a.png)
-
-### Deney B: Dengesiz Işık + Güneş Yansıması
-![Deney B](gorseller/7_ders_deney_b.png)
-
-### Renkli Görüntüde Yanlış (BGR) ve Doğru (LAB + CLAHE) Yol
-![Renkli Kiyas](gorseller/7_ders_renkli.png)
+<img width="1024" height="400" alt="7_ders_deney_b" src="https://github.com/user-attachments/assets/27d0331f-8220-41cb-802e-25bd9f68a04e" />
+<img width="1024" height="400" alt="7_ders_deney_a" src="https://github.com/user-attachments/assets/c62d3eb6-fab5-40d3-be2b-89899e39b291" />
+<img width="960" height="240" alt="7_ders_renkli" src="https://github.com/user-attachments/assets/4e0c5c9f-de7d-418e-b34d-b8325f7c818c" />
