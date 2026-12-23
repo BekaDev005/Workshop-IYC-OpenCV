@@ -142,7 +142,7 @@ Workshop-IYC-OpenCV/
 * **Ne Öğrendim?** Su üstü hedef tespitini ve `MerkezIzleyici`'yi **yönlendirme komutu (`SOLA DON` / `ILERI GIT` / `SAGA DON`)**, pinhole kamera kalibrasyonuyla mesafe/hız tahmini, poligon yasak bölge ihlal alarmı, HUD ve `telemetri.json` kaydı ile birleştirdim.
 * **Çalıştırma:** `python _20_ders.py`
 
-### 2️⃣1️⃣ [21_ders](./21_ders) — YOLOv8 ile Canlı Nesne Tespiti
+### 2️⃣1️⃣ [21_ders](./021_ders) — YOLOv8 ile Canlı Nesne Tespiti
 * **Ne Öğrendim?** `ultralytics` **YOLOv8** (`yolov8n.pt` / `yolov8s.pt`) ile trafik sınıflarını tespit etmeyi, farklı güven eşiklerinin (`conf`) sonuçlara etkisini incelemeyi ve CPU/GPU çıkarım hızını (FPS) kıyaslamayı öğrendim.
 * **Çalıştırma:** `python _21_ders.py`
 
