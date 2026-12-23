@@ -25,4 +25,5 @@ Gürültülü bir sahnede **eşikleme -> morfoloji -> kontur bulma -> alan filtr
 
 ## 3. Görsel Çıktı
 Solda morfoloji sonrası maske, sağda ise alan filtresinden geçmiş 4 nesnenin kutuları, alanları, merkez artı işaretleri ve en/boy oranları yer alır:
-![Kontur ve Bounding Box](gorseller/15_ders_kontur.png)
+<img width="1040" height="360" alt="15_ders_kontur" src="https://github.com/user-attachments/assets/1b05b4d5-a534-42f9-9abe-63ac7693b726" />
+
