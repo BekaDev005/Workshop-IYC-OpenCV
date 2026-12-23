@@ -24,4 +24,5 @@ Hem dışarıda beyaz gürültü lekeleri hem de içinde siyah delikler/çatlak 
 ```
 
 ## 4. Görsel Çıktı
-![Morfolojik Islemler](gorseller/13_ders_morfoloji.png)
+<img width="1140" height="680" alt="13_ders_morfoloji" src="https://github.com/user-attachments/assets/aaa3dec4-4426-4bd2-9f54-1161e6cbdc3c" />
+
