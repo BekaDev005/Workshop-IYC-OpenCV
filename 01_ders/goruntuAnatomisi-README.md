@@ -21,3 +21,6 @@ görüntü ile üç renk kanalı tek bir karşılaştırma ekranında birleştir
 ## 🚀 Çalıştırma
 ```bash
 python d01_01_goruntuAnatomisi.py
+
+<img width="800" height="600" alt="d01_goruntu_anatomisi" src="https://github.com/user-attachments/assets/bf1a90ec-d719-4109-9cc5-5b6dd362d2a8" />
+
