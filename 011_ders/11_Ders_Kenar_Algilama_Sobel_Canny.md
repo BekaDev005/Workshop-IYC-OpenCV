@@ -27,10 +27,13 @@
 
 ## 4. Görsel Çıktılar
 ### 1. Bulanıklaştırmanın Etkisi
-![Bulanik Etkisi](gorseller/11_ders_bulanik_etkisi.png)
+<img width="1600" height="300" alt="11_ders_bulanik_etkisi" src="https://github.com/user-attachments/assets/ec9960d4-d9cd-41c2-aef8-2e1a00ae5fc0" />
+
 
 ### 2. Sobel Yönlü Türev
-![Sobel](gorseller/11_ders_sobel.png)
+<img width="1600" height="300" alt="11_ders_sobel" src="https://github.com/user-attachments/assets/dea8999d-8430-4683-b7b3-1933385b4e7f" />
+
 
 ### 3. Canny Eşik Değerleri Karşılaştırması
-![Canny Esik](gorseller/11_ders_canny_esik.png)
+<img width="1600" height="300" alt="11_ders_canny_esik" src="https://github.com/user-attachments/assets/0c15e39e-0a0a-4b37-886f-abcc18c26143" />
+
